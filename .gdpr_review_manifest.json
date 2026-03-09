@@ -1,0 +1,33 @@
+{
+  "base_commit": "68273fbd2d3794bddcc09c23c7b4066cc19c332e",
+  "base_commit_sha": "f74b26b7917d2eb1e3ef71eb49a4c85d92d6d4a4",
+  "branch": "code-review/f74b26b7-8432d9eaaa66",
+  "buggy_files": [
+    ".gitignore",
+    "app/assets/config/manifest.js",
+    "app/assets/stylesheets/application.scss",
+    "app/assets/stylesheets/bootstrap-litera.css",
+    "app/javascript/controllers/application.js",
+    "app/views/file_pushes/new.html.erb",
+    "config/importmap.rb",
+    "config/initializers/assets.rb"
+  ],
+  "case_id": "8432d9eaaa66",
+  "code_base_b": "pglombardo/PasswordPusher",
+  "schema_version": 2,
+  "target_files": [
+    ".gitignore",
+    "app/assets/config/manifest.js",
+    "app/assets/stylesheets/application.scss",
+    "app/assets/stylesheets/bootstrap-litera.css",
+    "app/javascript/controllers/application.js",
+    "app/views/file_pushes/new.html.erb",
+    "config/importmap.rb",
+    "config/initializers/assets.rb",
+    "app/assets/images/android-icon-192x192.png",
+    "app/controllers/pages_controller.rb",
+    "app/javascript/controllers/knobs_controller.js",
+    "app/views/devise/mailer/email_changed.html.erb",
+    "config/environments/production.rb"
+  ]
+}
